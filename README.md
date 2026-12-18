@@ -32,6 +32,7 @@ I'm Erdem, a Computer Engineering student in Türkiye who learns by shipping com
 - 🦀 Shipping **local-first Windows apps** with Tauri 2 + Rust + React
 - 🌍 Working on **geospatial & disaster-risk research** with PostGIS and satellite data
 - 🔬 Interested in AI systems that are explainable, private and actually useful
+- 📚 Currently learning: advanced distributed systems, Rust internals and applied ML security
 
 ---
 
